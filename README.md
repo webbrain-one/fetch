@@ -1,3 +1,5 @@
+
+
 # Fetch
 
 A file search application that utilizes locally generated semantic vector embeddings to supplement searches with the actual content of the files themselves. Use AI to search through your files, completely and purely on your personal machine!
@@ -243,7 +245,7 @@ cd fetch-tauri
 npm install
 
 # Run in development mode
-npm run dev
+npm run tauri dev
 ```
 
 This will start the development server and launch the Fetch GUI application.
